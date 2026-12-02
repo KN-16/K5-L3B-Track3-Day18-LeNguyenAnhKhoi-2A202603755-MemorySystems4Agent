@@ -1,0 +1,18 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.12, pytest-8.4.2, pluggy-1.7.0 -- D:\AI_track3\lab18\K5-L3B-Track3-Day18-LeNguyenAnhKhoi-2A202603755-MemorySystems4Agent\.venv\Scripts\python.exe
+cachedir: tmp\pytest-cache-783fb8a-bonus-offline
+rootdir: D:\AI_track3\lab18\K5-L3B-Track3-Day18-LeNguyenAnhKhoi-2A202603755-MemorySystems4Agent
+configfile: lab\config\pytest.ini
+plugins: anyio-4.16.0, langsmith-0.16.4
+collecting ... collected 15 items / 13 deselected / 2 selected
+
+lab/tests/student/test_agents.py::test_bonus_confidence Có lẽ mình thích uống trà ô long. Ngưỡng 0.3, ghi hồ sơ True, recall sau restart True.
+Có lẽ mình thích uống trà ô long. Ngưỡng 0.7, ghi hồ sơ False, recall sau restart False.
+Mình thích uống trà ô long. Ngưỡng 0.7, ghi hồ sơ True, recall sau restart True.
+PASSED
+lab/tests/student/test_agents.py::test_bonus_decay Đồ uống yêu thích của mình là trà hoa cúc. TTL None, tuổi fact 4, xác nhận lại False, recall sau restart True.
+Đồ uống yêu thích của mình là trà hoa cúc. TTL 3, tuổi fact 4, xác nhận lại False, recall sau restart False.
+Đồ uống yêu thích của mình là trà hoa cúc. TTL 3, tuổi fact 2, xác nhận lại True, recall sau restart True.
+PASSED
+
+====================== 2 passed, 13 deselected in 0.20s =======================

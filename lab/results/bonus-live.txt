@@ -1,0 +1,15 @@
+Bonus B3 — OpenAI
+Model cấu hình — gpt-4.1-mini-2025-04-14
+Dữ liệu giả, lượt học — Mình thích uống trà hoa đậu biếc.
+Câu hỏi ở thread mới — Đồ uống yêu thích của mình là gì?
+Tổng lượt gọi model — 4
+| Agent    | Chế độ   |   Recall |   Lượt gọi model | Input tokens   | Output tokens   | Model provider báo      |
+|----------|----------|----------|------------------|----------------|-----------------|-------------------------|
+| Baseline | offline  |      0.0 |                0 | N/A            | N/A             | N/A                     |
+| Advanced | offline  |      1.0 |                0 | N/A            | N/A             | N/A                     |
+| Baseline | live     |      0.0 |                2 | 111            | 50              | gpt-4.1-mini-2025-04-14 |
+| Advanced | live     |      1.0 |                2 | 257            | 40              | gpt-4.1-mini-2025-04-14 |
+Baseline offline — Mình chưa có thông tin về đồ uống yêu thích.
+Advanced offline — Đồ uống yêu thích — trà hoa đậu biếc
+Baseline live — Bạn chưa chia sẻ thông tin về đồ uống yêu thích của mình nên mình chưa biết.
+Advanced live — Đồ uống yêu thích của bạn là trà hoa đậu biếc.
